@@ -10,7 +10,7 @@
 On a world scope, it toggles the display of an experience bar in characters sheets headers. An experience input is also shown in the character's configuration.
 
 ### Limited Physical Items Dialog
-If true, template used to display items changes on user scope: a card summarizes the item's data. The card looks like an ability card in a character's sheet's fight tab.
+If true, template used to display items changes on user scope: a card summarizes the item's data. The card looks like an ability card in a character's sheet's fight tab. It must be set to true for the Roll/Display button to be displayed.
 
 ### Theme
 It should actually be replaced in favor of "Preferred Color Scheme" in Core settings. Currently, only black is done anyway.
