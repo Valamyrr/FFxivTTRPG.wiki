@@ -15,3 +15,35 @@
 5. By default, you have 0 health point and no health max. You can edit your health points directly through inputs inside your health bar.
 
 6. To add or remove mana points, you have to use respectively right or left click on your mana bar.
+
+# Add Abilities & Traits
+
+1. In the items tab, click on Create Item and choose the ability type you want. (You can choose from the compendium if you have one)
+
+![](https://www.pixenli.com/image/00FCSd4J)
+
+2. Drag & drop your ability onto your character sheet. There are four categories. Limit break can be found in "Traits & Other effects".
+
+3. You can fill an ability's properties by clicking on its image. [Foundry has a dice tutorials for formulas](https://foundryvtt.com/article/dice/).
+
+# Attributes
+
+1. Head to your character's info: ![](https://github.com/Valamyrr/FFxivTTRPG/blob/master/assets/hud/character.png)
+
+2. Each meteor is an input field to edit your primary attributes.
+
+3. If you have dropped titles items onto your character sheet, you can choose one there. It will be displayed in the header.
+
+# Inventory
+
+1. Head to your character's inventory: ![](https://github.com/Valamyrr/FFxivTTRPG/blob/master/assets/hud/inventory.png)
+
+2. Any type defined in the inventory [config](https://github.com/Valamyrr/FFxivTTRPG/blob/49e165c8b427feb0ca66568f418d041daeb68252/module/helpers/config.mjs#L129) is displayed in the 27 cells. They can be moved and switched. Position is persistent.
+
+3. Currencies are displayed until you set its value to a negative value.
+
+# Character Settings
+
+1. Head to your character's settings : ![](https://github.com/Valamyrr/FFxivTTRPG/blob/master/assets/hud/configuration.png)
+
+2. There, you can change your character's name, level and class (among those [defined in the config](https://github.com/Valamyrr/FFxivTTRPG/blob/49e165c8b427feb0ca66568f418d041daeb68252/module/helpers/config.mjs#L102)).
