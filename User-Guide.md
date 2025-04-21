@@ -32,18 +32,24 @@
 
 2. Each meteor is an input field to edit your primary attributes.
 
-3. If you have dropped titles items onto your character sheet, you can choose one there. It will be displayed in the header.
+3. Clicking on a primary attribute name rolls 1d20 and adds any modifier to this attribute (titles, traits and others).
 
 # Inventory
 
 1. Head to your character's inventory: ![](https://github.com/Valamyrr/FFxivTTRPG/blob/master/assets/hud/inventory.png)
 
-2. Any type defined in the inventory [config](https://github.com/Valamyrr/FFxivTTRPG/blob/49e165c8b427feb0ca66568f418d041daeb68252/module/helpers/config.mjs#L129) is displayed in the 27 cells. They can be moved and switched. Position is persistent.
+2. Any type defined in the inventory [config](https://github.com/Valamyrr/FFxivTTRPG/blob/master/module/helpers/config.mjs#L129) is displayed in the 27 cells. They can be moved and switched. Position is persistent.
 
 3. Currencies are displayed until you set its value to a negative value.
+
+4. Augments often grant abilities or grant a base effect. To link an ability, you first have to find its ID. There are multiple ways to do so. The easiest one is to open your web console (F12) and type the command `game.items.getName("Aetherwall")._id ` (using the right Ability name).
+
+# Minions & Pets
+
+1. To show Pets on a character sheet, the corresponding setting (last tab on the sheet) must be set to True. Then, a Pet Actor can be dropped on a Character Sheet and it will be shown as a block.
 
 # Character Settings
 
 1. Head to your character's settings : ![](https://github.com/Valamyrr/FFxivTTRPG/blob/master/assets/hud/configuration.png)
 
-2. There, you can change your character's name, level and class (among those [defined in the config](https://github.com/Valamyrr/FFxivTTRPG/blob/49e165c8b427feb0ca66568f418d041daeb68252/module/helpers/config.mjs#L102)).
+2. There, you can change your character's name, level and class (among those [defined in the config](https://github.com/Valamyrr/FFxivTTRPG/blob/master/module/helpers/config.mjs#L102)).
